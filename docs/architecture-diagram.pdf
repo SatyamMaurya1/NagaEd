@@ -1,0 +1,98 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 842] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1792 >>
+stream
+1 0 0 1 0 0 cm
+/F1 20 Tf
+BT 72 760 Td (NagaEd Full-Stack Architecture) Tj ET
+/F1 10 Tf
+BT 72 738 Td (Docker Compose network. Services communicate by container service name; secrets load from .env.) Tj ET
+
+0.94 0.97 1 rg 0.10 0.20 0.30 RG
+72 610 120 58 re B
+/F1 12 Tf
+BT 96 642 Td (Browser User) Tj ET
+/F1 9 Tf
+BT 96 626 Td (http://localhost:3000) Tj ET
+
+0.94 0.99 0.95 rg 0.10 0.30 0.20 RG
+245 610 150 58 re B
+/F1 12 Tf
+BT 274 642 Td (React + Nginx) Tj ET
+/F1 9 Tf
+BT 267 626 Td (frontend:8080) Tj ET
+
+1 0.97 0.90 rg 0.45 0.28 0.05 RG
+445 665 130 58 re B
+/F1 12 Tf
+BT 472 697 Td (Express API) Tj ET
+/F1 9 Tf
+BT 470 681 Td (api:4000) Tj ET
+
+0.96 0.94 1 rg 0.25 0.20 0.45 RG
+445 555 130 58 re B
+/F1 12 Tf
+BT 471 587 Td (FastAPI AI) Tj ET
+/F1 9 Tf
+BT 461 571 Td (ai-service:8000) Tj ET
+
+0.98 0.98 0.98 rg 0.25 0.25 0.25 RG
+615 665 120 58 re B
+/F1 12 Tf
+BT 653 697 Td (MySQL) Tj ET
+/F1 9 Tf
+BT 649 681 Td (db:3306 private) Tj ET
+
+0.98 0.98 0.98 rg 0.25 0.25 0.25 RG
+615 555 120 58 re B
+/F1 12 Tf
+BT 657 587 Td (Groq) Tj ET
+/F1 9 Tf
+BT 639 571 Td (External HTTPS API) Tj ET
+
+0 0 0 RG 1.5 w
+192 639 m 245 639 l S
+395 685 m 445 694 l S
+395 635 m 445 584 l S
+575 694 m 615 694 l S
+575 584 m 615 584 l S
+
+/F1 9 Tf
+BT 204 648 Td (HTTP) Tj ET
+BT 405 705 Td (/api/*) Tj ET
+BT 404 610 Td (/ai/*) Tj ET
+BT 582 704 Td (SQL) Tj ET
+BT 580 594 Td (HTTPS) Tj ET
+
+/F1 10 Tf
+BT 72 500 Td (Public ports: frontend 3000, API 4000, AI docs 8000/docs. MySQL is not published.) Tj ET
+BT 72 482 Td (Auth flow: register/login via Express, bcrypt password hashes in MySQL, JWT returned to frontend.) Tj ET
+BT 72 464 Td (Protected user lookup: frontend sends Authorization: Bearer token to GET /api/users/:id.) Tj ET
+BT 72 446 Td (AI feature: frontend sends interests to FastAPI, which calls Groq using GROQ_API_KEY.) Tj ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2155
+%%EOF

@@ -1,0 +1,17 @@
+flowchart LR
+    User["Browser user"]
+    Frontend["React frontend\nNginx container\nPublic: localhost:3000"]
+    Api["Node.js Express API\nContainer: api:4000\nPublic: localhost:4000"]
+    Db[("MySQL database\nContainer: db:3306\nPrivate network only")]
+    Ai["FastAPI AI service\nContainer: ai-service:8000\nPublic docs: localhost:8000/docs"]
+    Groq["Groq API\nExternal LLM"]
+
+    User -->|HTTP| Frontend
+    Frontend -->|/api/* proxy| Api
+    Frontend -->|/ai/* proxy| Ai
+    Api -->|mysql2 parameterized queries| Db
+    Ai -->|HTTPS with GROQ_API_KEY| Groq
+
+    Api -.->|JWT auth| Frontend
+    Db -.->|healthcheck| Api
+    Ai -.->|Swagger UI| User
