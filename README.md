@@ -1,5 +1,9 @@
 # NagaEd Hurdle Task
 
+**Name:** Satyam Maurya  
+**Email:** mauryasatyam138@gmail.com  
+**GitHub:** https://github.com/satyammaurya1
+
 Small full-stack registration and authentication feature using React, Node.js/Express, FastAPI, MySQL, and Docker Compose.
 
 ## Architecture
@@ -10,7 +14,7 @@ Small full-stack registration and authentication feature using React, Node.js/Ex
 - FastAPI Swagger UI: `http://localhost:8000/docs`
 - MySQL is private to the Compose network.
 
-See [docs/architecture-diagram.pdf](docs/architecture-diagram.pdf) for the one-page architecture diagram and [docs/architecture-diagram.mmd](docs/architecture-diagram.mmd) for its source.
+See [architecture-diagram.pdf](architecture-diagram.pdf) for the one-page architecture diagram and [docs/architecture-diagram.mmd](docs/architecture-diagram.mmd) for its source.
 
 ## Run With Docker
 
